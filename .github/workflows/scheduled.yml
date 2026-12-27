@@ -11,6 +11,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
       - name: Check all links
-        uses: AlexanderDokuchaev/md-dead-link-check@v1.3.0
+        uses: AlexanderDokuchaev/md-dead-link-check@v1.4.0
         with:
           config: .config/md_dead_link_check.ini
